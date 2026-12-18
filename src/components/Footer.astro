@@ -1,0 +1,16 @@
+---
+// Componente Astro 3 · Pie de página. Prop: autor.
+const { autor } = Astro.props;
+---
+
+<footer>
+  <p>Hecho por {autor} con Astro y React</p>
+</footer>
+
+<style>
+  footer {
+    text-align: center;
+    padding: 2rem 0;
+    color: var(--oro);
+  }
+</style>

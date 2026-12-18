@@ -1,0 +1,39 @@
+.arbol {
+  display: grid;
+  justify-items: center;
+  gap: 1rem;
+}
+
+.arbol svg {
+  width: min(100%, 20rem);
+  height: auto;
+}
+
+.copa {
+  fill: #2c7a5c;
+}
+
+.tronco {
+  fill: #7a4b2a;
+}
+
+.estrella {
+  fill: var(--oro);
+}
+
+.luz {
+  fill: #2d4a44;
+  stroke: #f3f6f8;
+  stroke-opacity: 0.3;
+  cursor: pointer;
+}
+
+.luz.encendida {
+  fill: var(--color);
+  filter: drop-shadow(0 0 6px var(--color));
+}
+
+.botones {
+  display: flex;
+  gap: 0.75rem;
+}

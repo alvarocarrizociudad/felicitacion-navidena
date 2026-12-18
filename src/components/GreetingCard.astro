@@ -1,0 +1,31 @@
+---
+// Componente Astro 2 · Tarjeta con el mensaje. Props: para, mensaje y de.
+const { para, mensaje, de } = Astro.props;
+---
+
+<article>
+  <h2>{para}</h2>
+  <p>{mensaje}</p>
+  <p class="firma">Con cariño, {de}</p>
+</article>
+
+<style>
+  article {
+    background: var(--nieve);
+    color: #1b2a33;
+    padding: 1.5rem;
+    border-left: 8px solid var(--rojo);
+    border-radius: 8px;
+    display: grid;
+    gap: 1rem;
+  }
+
+  h2 {
+    color: var(--rojo);
+  }
+
+  .firma {
+    font-style: italic;
+    text-align: right;
+  }
+</style>

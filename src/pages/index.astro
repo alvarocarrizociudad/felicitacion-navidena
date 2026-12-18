@@ -1,0 +1,44 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import GreetingCard from '../components/GreetingCard.astro';
+import Footer from '../components/Footer.astro';
+import Arbol from '../components/react/Arbol.jsx';
+
+const autor = 'Álvaro';
+---
+
+<Layout title="Feliz Navidad">
+  <main class="contenedor">
+    <Header titulo="Feliz Navidad" subtitulo="Pulsa las luces del árbol para encenderlas" />
+
+    <section class="principal">
+      <!-- client:load → React se activa en cuanto carga la página -->
+      <Arbol client:load mensaje="¡Árbol completo! Feliz Navidad" />
+
+      <GreetingCard
+        para="Querido compañero"
+        mensaje="Gracias por este año de clases, risas y mucho código. Te deseo unas fiestas tranquilas y un 2027 sin errores en producción."
+        de={autor}
+      />
+    </section>
+
+    <Footer autor={autor} />
+  </main>
+</Layout>
+
+<style>
+  .principal {
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+    padding: 2rem 0;
+  }
+
+  /* Ordenador: árbol y tarjeta en dos columnas */
+  @media (min-width: 800px) {
+    .principal {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>

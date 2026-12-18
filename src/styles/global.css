@@ -1,0 +1,45 @@
+:root {
+  --noche: #0e1f2e;
+  --oro: #f4c95d;
+  --rojo: #c8434b;
+  --nieve: #f3f6f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--noche);
+  color: var(--nieve);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+.contenedor {
+  width: min(100% - 2rem, 60rem);
+  margin: 0 auto;
+}
+
+.boton {
+  font: inherit;
+  cursor: pointer;
+  border: 2px solid var(--oro);
+  background: transparent;
+  color: var(--oro);
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+}
+
+.boton:hover {
+  background: var(--oro);
+  color: var(--noche);
+}
